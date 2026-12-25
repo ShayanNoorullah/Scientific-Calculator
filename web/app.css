@@ -1,0 +1,19 @@
+.layout{display:grid;gap:16px;grid-template-columns:1fr}
+@media(min-width:880px){.layout{grid-template-columns:minmax(0,1.5fr) 1fr}}
+.between{justify-content:space-between}.small{font-size:.85rem}
+.display{background:var(--panel2);border:1px solid var(--line);border-radius:10px;padding:12px 14px;margin-bottom:14px}
+#expr{width:100%;border:none;background:none;font-size:1.6rem;text-align:right;padding:8px 0;font-variant-numeric:tabular-nums;font-family:ui-monospace,SFMono-Regular,Menlo,monospace}
+.result{text-align:right;font-size:1.05rem;color:var(--muted);min-height:1.6em;font-variant-numeric:tabular-nums}
+.result.err{color:var(--bad)}
+.keys{display:grid;grid-template-columns:repeat(6,1fr);gap:8px}
+.keys button{padding:12px 0;font-size:1rem}
+.keys .num{background:var(--panel)}
+.keys .op{color:var(--accent)}
+.keys .eq{background:var(--accent);border-color:var(--accent);color:#fff;grid-column:span 2}
+.keys .fn{font-size:.88rem;color:var(--muted)}
+.hist h2{font-size:1.05rem;margin:0}
+.history{list-style:none;padding:0;margin:12px 0 0;max-height:420px;overflow:auto}
+.history li{padding:9px 6px;border-bottom:1px solid var(--line);cursor:pointer;text-align:right;font-family:ui-monospace,monospace;font-size:.9rem}
+.history li:hover{background:var(--panel2)}
+.history li b{display:block;font-size:1rem;color:var(--text)}
+.history li span{color:var(--muted)}

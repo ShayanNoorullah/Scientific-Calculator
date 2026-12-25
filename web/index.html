@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Scientific Calculator · Shayan Noorullah</title>
+<meta name="description" content="A scientific calculator with trigonometry, logarithms, powers, factorials, degree and radian modes, and a history of results.">
+<link rel="stylesheet" href="base.css"><link rel="stylesheet" href="app.css">
+</head>
+<body>
+<div class="wrap">
+  <header class="top"><div><h1>Scientific Calculator</h1><p>Type an expression or use the keypad. Works with your keyboard too.</p></div></header>
+  <div class="layout">
+    <section class="card calc">
+      <div class="display">
+        <div class="row between"><span class="badge" id="mode">DEG</span><span class="muted small" id="mem"></span></div>
+        <input id="expr" autocomplete="off" spellcheck="false" aria-label="Expression" placeholder="0">
+        <div id="result" class="result" aria-live="polite">&nbsp;</div>
+      </div>
+      <div class="keys" id="keys"></div>
+    </section>
+    <aside class="card hist">
+      <div class="row between"><h2>History</h2><button id="clearHist">Clear</button></div>
+      <ol id="history" class="history"></ol>
+      <p class="muted small" id="histEmpty">Results you calculate appear here. Tap one to reuse it.</p>
+    </aside>
+  </div>
+  <footer class="foot"><span>Shayan Noorullah</span><a href="https://github.com/ShayanNoorullah/Scientific-Calculator">Source on GitHub</a><a href="https://shayannoorullah.tech">shayannoorullah.tech</a></footer>
+</div>
+<script src="parser.js"></script><script src="app.js"></script>
+</body>
+</html>
